@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 10:35",
+ "generated_at": "2026-12-19 15:46",
  "location": "Seri Iskandar, Perak",
  "units": {
   "temperature": "degC",
@@ -8,164 +8,164 @@
   "wind_speed": "km/h"
  },
  "counts": {
-  "observations": 579,
-  "forecasts": 4183
+  "observations": 584,
+  "forecasts": 4230
  },
  "period": {
   "start": "2026-11-11 18:00:00",
-  "end": "2026-12-19 18:00:00",
-  "days": 38.0
+  "end": "2026-12-19 23:00:00",
+  "days": 38.21
  },
- "matched_pairs": 2582,
+ "matched_pairs": 2627,
  "overall": {
   "temperature": {
-   "n": 2582,
-   "mae": 0.819,
-   "rmse": 1.076,
-   "bias": -0.427,
-   "r": 0.871
+   "n": 2627,
+   "mae": 0.816,
+   "rmse": 1.07,
+   "bias": -0.433,
+   "r": 0.872
   },
   "humidity": {
-   "n": 2582,
-   "mae": 2.9,
-   "rmse": 4.589,
-   "bias": 0.371,
+   "n": 2627,
+   "mae": 2.893,
+   "rmse": 4.568,
+   "bias": 0.4,
    "r": 0.855
   },
   "rainfall": {
-   "n": 2582,
-   "mae": 0.916,
-   "rmse": 1.963,
-   "bias": -0.192,
-   "r": 0.334
+   "n": 2627,
+   "mae": 0.91,
+   "rmse": 1.947,
+   "bias": -0.189,
+   "r": 0.331
   },
   "wind_speed": {
-   "n": 2582,
-   "mae": 2.351,
-   "rmse": 3.034,
-   "bias": -0.476,
-   "r": 0.193
+   "n": 2627,
+   "mae": 2.344,
+   "rmse": 3.025,
+   "bias": -0.447,
+   "r": 0.195
   }
  },
  "by_lead_bucket": {
   "temperature": {
    "1-6h": {
-    "n": 317,
-    "mae": 0.674,
-    "rmse": 0.931,
-    "bias": -0.329,
+    "n": 322,
+    "mae": 0.676,
+    "rmse": 0.927,
+    "bias": -0.337,
     "r": 0.888
    },
    "7-12h": {
-    "n": 352,
-    "mae": 0.792,
-    "rmse": 1.079,
-    "bias": -0.322,
+    "n": 358,
+    "mae": 0.789,
+    "rmse": 1.073,
+    "bias": -0.327,
     "r": 0.87
    },
    "13-24h": {
-    "n": 702,
-    "mae": 0.787,
-    "rmse": 1.011,
-    "bias": -0.461,
+    "n": 715,
+    "mae": 0.789,
+    "rmse": 1.008,
+    "bias": -0.469,
     "r": 0.886
    },
    "25-48h": {
-    "n": 1211,
-    "mae": 0.884,
-    "rmse": 1.145,
-    "bias": -0.464,
+    "n": 1232,
+    "mae": 0.877,
+    "rmse": 1.137,
+    "bias": -0.468,
     "r": 0.86
    }
   },
   "humidity": {
    "1-6h": {
-    "n": 317,
-    "mae": 2.71,
-    "rmse": 4.309,
-    "bias": 0.653,
+    "n": 322,
+    "mae": 2.711,
+    "rmse": 4.295,
+    "bias": 0.68,
     "r": 0.864
    },
    "7-12h": {
-    "n": 352,
-    "mae": 3.466,
-    "rmse": 5.21,
-    "bias": 0.188,
+    "n": 358,
+    "mae": 3.444,
+    "rmse": 5.182,
+    "bias": 0.215,
     "r": 0.837
    },
    "13-24h": {
-    "n": 702,
-    "mae": 2.64,
-    "rmse": 4.069,
-    "bias": 0.366,
-    "r": 0.879
+    "n": 715,
+    "mae": 2.646,
+    "rmse": 4.061,
+    "bias": 0.414,
+    "r": 0.878
    },
    "25-48h": {
-    "n": 1211,
-    "mae": 2.937,
-    "rmse": 4.749,
-    "bias": 0.353,
-    "r": 0.846
+    "n": 1232,
+    "mae": 2.925,
+    "rmse": 4.722,
+    "bias": 0.373,
+    "r": 0.845
    }
   },
   "rainfall": {
    "1-6h": {
-    "n": 317,
-    "mae": 0.962,
-    "rmse": 2.127,
-    "bias": -0.291,
+    "n": 322,
+    "mae": 0.951,
+    "rmse": 2.107,
+    "bias": -0.284,
     "r": 0.382
    },
    "7-12h": {
-    "n": 352,
-    "mae": 1.002,
-    "rmse": 2.11,
-    "bias": -0.128,
-    "r": 0.318
+    "n": 358,
+    "mae": 0.997,
+    "rmse": 2.095,
+    "bias": -0.118,
+    "r": 0.316
    },
    "13-24h": {
-    "n": 702,
-    "mae": 0.807,
-    "rmse": 1.716,
-    "bias": -0.169,
-    "r": 0.404
+    "n": 715,
+    "mae": 0.805,
+    "rmse": 1.704,
+    "bias": -0.17,
+    "r": 0.4
    },
    "25-48h": {
-    "n": 1211,
-    "mae": 0.942,
-    "rmse": 2.007,
+    "n": 1232,
+    "mae": 0.936,
+    "rmse": 1.991,
     "bias": -0.197,
-    "r": 0.286
+    "r": 0.284
    }
   },
   "wind_speed": {
    "1-6h": {
-    "n": 317,
-    "mae": 2.066,
-    "rmse": 2.774,
-    "bias": -0.521,
-    "r": 0.279
+    "n": 322,
+    "mae": 2.076,
+    "rmse": 2.773,
+    "bias": -0.495,
+    "r": 0.276
    },
    "7-12h": {
-    "n": 352,
-    "mae": 2.352,
-    "rmse": 2.977,
-    "bias": -0.546,
-    "r": 0.304
+    "n": 358,
+    "mae": 2.351,
+    "rmse": 2.98,
+    "bias": -0.519,
+    "r": 0.3
    },
    "13-24h": {
-    "n": 702,
-    "mae": 2.268,
-    "rmse": 2.923,
-    "bias": -0.263,
-    "r": 0.207
+    "n": 715,
+    "mae": 2.273,
+    "rmse": 2.928,
+    "bias": -0.222,
+    "r": 0.201
    },
    "25-48h": {
-    "n": 1211,
-    "mae": 2.474,
-    "rmse": 3.175,
-    "bias": -0.567,
-    "r": 0.127
+    "n": 1232,
+    "mae": 2.453,
+    "rmse": 3.154,
+    "bias": -0.543,
+    "r": 0.138
    }
   }
  },
@@ -173,67 +173,67 @@
   "temperature": [
    {
     "lead": 1,
-    "mae": 0.591
+    "mae": 0.594
    },
    {
     "lead": 2,
-    "mae": 0.663
+    "mae": 0.661
    },
    {
     "lead": 3,
-    "mae": 0.647
+    "mae": 0.646
    },
    {
     "lead": 4,
-    "mae": 0.82
+    "mae": 0.813
    },
    {
     "lead": 5,
-    "mae": 0.726
+    "mae": 0.735
    },
    {
     "lead": 6,
-    "mae": 0.559
+    "mae": 0.564
    },
    {
     "lead": 7,
-    "mae": 0.728
+    "mae": 0.719
    },
    {
     "lead": 8,
-    "mae": 0.839
+    "mae": 0.831
    },
    {
     "lead": 9,
-    "mae": 0.822
+    "mae": 0.81
    },
    {
     "lead": 10,
-    "mae": 0.938
+    "mae": 0.945
    },
    {
     "lead": 11,
-    "mae": 0.758
+    "mae": 0.762
    },
    {
     "lead": 12,
-    "mae": 0.685
+    "mae": 0.686
    },
    {
     "lead": 13,
-    "mae": 0.709
+    "mae": 0.711
    },
    {
     "lead": 14,
-    "mae": 0.808
+    "mae": 0.819
    },
    {
     "lead": 15,
-    "mae": 0.828
+    "mae": 0.831
    },
    {
     "lead": 16,
-    "mae": 0.855
+    "mae": 0.848
    },
    {
     "lead": 17,
@@ -245,387 +245,387 @@
    },
    {
     "lead": 19,
-    "mae": 0.809
+    "mae": 0.814
    },
    {
     "lead": 20,
-    "mae": 0.714
+    "mae": 0.717
    },
    {
     "lead": 21,
-    "mae": 0.767
+    "mae": 0.762
    },
    {
     "lead": 22,
-    "mae": 0.75
+    "mae": 0.752
    },
    {
     "lead": 23,
-    "mae": 0.79
+    "mae": 0.792
    },
    {
     "lead": 24,
-    "mae": 0.742
+    "mae": 0.748
    },
    {
     "lead": 25,
-    "mae": 0.698
+    "mae": 0.704
    },
    {
     "lead": 26,
-    "mae": 0.85
+    "mae": 0.839
    },
    {
     "lead": 27,
-    "mae": 0.74
+    "mae": 0.748
    },
    {
     "lead": 28,
-    "mae": 0.873
+    "mae": 0.864
    },
    {
     "lead": 29,
-    "mae": 0.892
+    "mae": 0.887
    },
    {
     "lead": 30,
-    "mae": 0.772
+    "mae": 0.764
    },
    {
     "lead": 31,
-    "mae": 0.951
+    "mae": 0.934
    },
    {
     "lead": 32,
-    "mae": 0.918
+    "mae": 0.904
    },
    {
     "lead": 33,
-    "mae": 0.902
+    "mae": 0.891
    },
    {
     "lead": 34,
-    "mae": 0.942
+    "mae": 0.925
    },
    {
     "lead": 35,
-    "mae": 0.956
+    "mae": 0.945
    },
    {
     "lead": 36,
-    "mae": 0.978
+    "mae": 0.985
    },
    {
     "lead": 37,
-    "mae": 0.838
-   },
-   {
-    "lead": 38,
-    "mae": 0.832
-   },
-   {
-    "lead": 39,
-    "mae": 0.755
-   },
-   {
-    "lead": 40,
     "mae": 0.835
    },
    {
-    "lead": 41,
+    "lead": 38,
+    "mae": 0.812
+   },
+   {
+    "lead": 39,
     "mae": 0.754
    },
    {
+    "lead": 40,
+    "mae": 0.827
+   },
+   {
+    "lead": 41,
+    "mae": 0.737
+   },
+   {
     "lead": 42,
-    "mae": 0.806
+    "mae": 0.819
    },
    {
     "lead": 43,
-    "mae": 0.962
+    "mae": 0.957
    },
    {
     "lead": 44,
-    "mae": 1.122
+    "mae": 1.115
    },
    {
     "lead": 45,
-    "mae": 0.988
+    "mae": 0.976
    },
    {
     "lead": 46,
-    "mae": 0.869
+    "mae": 0.857
    },
    {
     "lead": 47,
-    "mae": 1.075
+    "mae": 1.059
    }
   ],
   "humidity": [
    {
     "lead": 1,
-    "mae": 2.353
+    "mae": 2.314
    },
    {
     "lead": 2,
-    "mae": 2.605
-   },
-   {
-    "lead": 3,
-    "mae": 2.397
-   },
-   {
-    "lead": 4,
-    "mae": 3.183
-   },
-   {
-    "lead": 5,
-    "mae": 3.066
-   },
-   {
-    "lead": 6,
-    "mae": 2.459
-   },
-   {
-    "lead": 7,
-    "mae": 3.345
-   },
-   {
-    "lead": 8,
-    "mae": 3.596
-   },
-   {
-    "lead": 9,
-    "mae": 3.383
-   },
-   {
-    "lead": 10,
-    "mae": 4.436
-   },
-   {
-    "lead": 11,
-    "mae": 3.317
-   },
-   {
-    "lead": 12,
-    "mae": 2.823
-   },
-   {
-    "lead": 13,
-    "mae": 2.477
-   },
-   {
-    "lead": 14,
-    "mae": 2.714
-   },
-   {
-    "lead": 15,
-    "mae": 2.759
-   },
-   {
-    "lead": 16,
-    "mae": 2.536
-   },
-   {
-    "lead": 17,
-    "mae": 2.353
-   },
-   {
-    "lead": 18,
-    "mae": 2.9
-   },
-   {
-    "lead": 19,
-    "mae": 3.105
-   },
-   {
-    "lead": 20,
-    "mae": 2.351
-   },
-   {
-    "lead": 21,
-    "mae": 2.367
-   },
-   {
-    "lead": 22,
-    "mae": 2.516
-   },
-   {
-    "lead": 23,
-    "mae": 2.948
-   },
-   {
-    "lead": 24,
     "mae": 2.636
    },
    {
+    "lead": 3,
+    "mae": 2.458
+   },
+   {
+    "lead": 4,
+    "mae": 3.148
+   },
+   {
+    "lead": 5,
+    "mae": 3.0
+   },
+   {
+    "lead": 6,
+    "mae": 2.508
+   },
+   {
+    "lead": 7,
+    "mae": 3.305
+   },
+   {
+    "lead": 8,
+    "mae": 3.603
+   },
+   {
+    "lead": 9,
+    "mae": 3.426
+   },
+   {
+    "lead": 10,
+    "mae": 4.357
+   },
+   {
+    "lead": 11,
+    "mae": 3.279
+   },
+   {
+    "lead": 12,
+    "mae": 2.794
+   },
+   {
+    "lead": 13,
+    "mae": 2.5
+   },
+   {
+    "lead": 14,
+    "mae": 2.719
+   },
+   {
+    "lead": 15,
+    "mae": 2.78
+   },
+   {
+    "lead": 16,
+    "mae": 2.466
+   },
+   {
+    "lead": 17,
+    "mae": 2.385
+   },
+   {
+    "lead": 18,
+    "mae": 2.934
+   },
+   {
+    "lead": 19,
+    "mae": 3.069
+   },
+   {
+    "lead": 20,
+    "mae": 2.328
+   },
+   {
+    "lead": 21,
+    "mae": 2.344
+   },
+   {
+    "lead": 22,
+    "mae": 2.571
+   },
+   {
+    "lead": 23,
+    "mae": 3.0
+   },
+   {
+    "lead": 24,
+    "mae": 2.643
+   },
+   {
     "lead": 25,
-    "mae": 2.34
+    "mae": 2.294
    },
    {
     "lead": 26,
-    "mae": 2.982
+    "mae": 3.018
    },
    {
     "lead": 27,
-    "mae": 2.617
+    "mae": 2.567
    },
    {
     "lead": 28,
-    "mae": 3.0
+    "mae": 2.982
    },
    {
     "lead": 29,
-    "mae": 3.417
+    "mae": 3.41
    },
    {
     "lead": 30,
-    "mae": 2.638
+    "mae": 2.644
    },
    {
     "lead": 31,
-    "mae": 3.491
+    "mae": 3.466
    },
    {
     "lead": 32,
-    "mae": 3.588
+    "mae": 3.577
    },
    {
     "lead": 33,
-    "mae": 3.0
+    "mae": 3.021
    },
    {
     "lead": 34,
-    "mae": 3.535
+    "mae": 3.477
    },
    {
     "lead": 35,
-    "mae": 3.42
+    "mae": 3.373
    },
    {
     "lead": 36,
-    "mae": 3.239
+    "mae": 3.234
    },
    {
     "lead": 37,
-    "mae": 2.532
+    "mae": 2.521
    },
    {
     "lead": 38,
-    "mae": 2.915
+    "mae": 2.837
    },
    {
     "lead": 39,
-    "mae": 2.588
+    "mae": 2.615
    },
    {
     "lead": 40,
-    "mae": 2.392
+    "mae": 2.462
    },
    {
     "lead": 41,
-    "mae": 1.92
+    "mae": 1.902
    },
    {
     "lead": 42,
-    "mae": 2.231
+    "mae": 2.208
    },
    {
     "lead": 43,
-    "mae": 2.691
+    "mae": 2.643
    },
    {
     "lead": 44,
-    "mae": 3.569
+    "mae": 3.593
    },
    {
     "lead": 45,
-    "mae": 3.544
+    "mae": 3.552
    },
    {
     "lead": 46,
-    "mae": 2.418
+    "mae": 2.429
    },
    {
     "lead": 47,
-    "mae": 3.382
+    "mae": 3.321
    }
   ],
   "rainfall": [
    {
     "lead": 1,
-    "mae": 0.515
+    "mae": 0.511
    },
    {
     "lead": 2,
-    "mae": 0.593
+    "mae": 0.584
    },
    {
     "lead": 3,
-    "mae": 0.638
+    "mae": 0.659
    },
    {
     "lead": 4,
-    "mae": 1.107
+    "mae": 1.103
    },
    {
     "lead": 5,
-    "mae": 1.444
+    "mae": 1.382
    },
    {
     "lead": 6,
-    "mae": 1.154
+    "mae": 1.157
    },
    {
     "lead": 7,
-    "mae": 1.278
+    "mae": 1.258
    },
    {
     "lead": 8,
-    "mae": 0.63
+    "mae": 0.628
    },
    {
     "lead": 9,
-    "mae": 0.812
+    "mae": 0.836
    },
    {
     "lead": 10,
-    "mae": 1.244
+    "mae": 1.221
    },
    {
     "lead": 11,
-    "mae": 1.237
+    "mae": 1.231
    },
    {
     "lead": 12,
-    "mae": 0.831
+    "mae": 0.824
    },
    {
     "lead": 13,
-    "mae": 0.948
+    "mae": 0.939
    },
    {
     "lead": 14,
-    "mae": 0.995
+    "mae": 0.97
    },
    {
     "lead": 15,
-    "mae": 0.931
+    "mae": 0.937
    },
    {
     "lead": 16,
-    "mae": 0.748
+    "mae": 0.74
    },
    {
     "lead": 17,
-    "mae": 0.62
+    "mae": 0.615
    },
    {
     "lead": 18,
-    "mae": 0.582
+    "mae": 0.585
    },
    {
     "lead": 19,
-    "mae": 0.937
+    "mae": 0.964
    },
    {
     "lead": 20,
@@ -633,412 +633,412 @@
    },
    {
     "lead": 21,
-    "mae": 0.742
+    "mae": 0.733
    },
    {
     "lead": 22,
-    "mae": 0.831
+    "mae": 0.825
    },
    {
     "lead": 23,
-    "mae": 0.814
+    "mae": 0.831
    },
    {
     "lead": 24,
-    "mae": 0.678
+    "mae": 0.668
    },
    {
     "lead": 25,
-    "mae": 0.658
+    "mae": 0.649
    },
    {
     "lead": 26,
-    "mae": 1.004
+    "mae": 0.95
    },
    {
     "lead": 27,
-    "mae": 0.897
+    "mae": 0.893
    },
    {
     "lead": 28,
-    "mae": 0.851
+    "mae": 0.839
    },
    {
     "lead": 29,
-    "mae": 0.838
+    "mae": 0.836
    },
    {
     "lead": 30,
-    "mae": 1.055
+    "mae": 1.078
    },
    {
     "lead": 31,
-    "mae": 1.407
+    "mae": 1.412
    },
    {
     "lead": 32,
-    "mae": 1.041
+    "mae": 0.965
    },
    {
     "lead": 33,
-    "mae": 1.081
+    "mae": 1.085
    },
    {
     "lead": 34,
-    "mae": 1.016
+    "mae": 1.018
    },
    {
     "lead": 35,
-    "mae": 1.188
+    "mae": 1.173
    },
    {
     "lead": 36,
-    "mae": 0.98
+    "mae": 0.983
    },
    {
     "lead": 37,
-    "mae": 0.736
+    "mae": 0.742
    },
    {
     "lead": 38,
-    "mae": 1.053
+    "mae": 1.018
    },
    {
     "lead": 39,
-    "mae": 1.198
+    "mae": 1.187
    },
    {
     "lead": 40,
-    "mae": 0.81
+    "mae": 0.84
    },
    {
     "lead": 41,
-    "mae": 0.59
+    "mae": 0.602
    },
    {
     "lead": 42,
-    "mae": 0.662
+    "mae": 0.651
    },
    {
     "lead": 43,
-    "mae": 0.551
+    "mae": 0.552
    },
    {
     "lead": 44,
-    "mae": 1.198
+    "mae": 1.188
    },
    {
     "lead": 45,
-    "mae": 0.733
+    "mae": 0.757
    },
    {
     "lead": 46,
-    "mae": 0.733
+    "mae": 0.748
    },
    {
     "lead": 47,
-    "mae": 1.353
+    "mae": 1.338
    }
   ],
   "wind_speed": [
    {
     "lead": 1,
-    "mae": 1.941
+    "mae": 1.954
    },
    {
     "lead": 2,
-    "mae": 2.042
+    "mae": 2.018
    },
    {
     "lead": 3,
-    "mae": 1.974
+    "mae": 1.969
    },
    {
     "lead": 4,
-    "mae": 2.208
+    "mae": 2.22
    },
    {
     "lead": 5,
-    "mae": 2.003
+    "mae": 2.031
    },
    {
     "lead": 6,
-    "mae": 2.164
+    "mae": 2.193
    },
    {
     "lead": 7,
-    "mae": 2.083
+    "mae": 2.088
    },
    {
     "lead": 8,
-    "mae": 2.2
-   },
-   {
-    "lead": 9,
-    "mae": 2.23
-   },
-   {
-    "lead": 10,
-    "mae": 2.953
-   },
-   {
-    "lead": 11,
-    "mae": 2.207
-   },
-   {
-    "lead": 12,
-    "mae": 2.469
-   },
-   {
-    "lead": 13,
     "mae": 2.178
    },
    {
+    "lead": 9,
+    "mae": 2.213
+   },
+   {
+    "lead": 10,
+    "mae": 3.093
+   },
+   {
+    "lead": 11,
+    "mae": 2.136
+   },
+   {
+    "lead": 12,
+    "mae": 2.437
+   },
+   {
+    "lead": 13,
+    "mae": 2.176
+   },
+   {
     "lead": 14,
-    "mae": 2.73
+    "mae": 2.755
    },
    {
     "lead": 15,
-    "mae": 2.203
+    "mae": 2.164
    },
    {
     "lead": 16,
-    "mae": 2.275
+    "mae": 2.224
    },
    {
     "lead": 17,
-    "mae": 2.214
+    "mae": 2.21
    },
    {
     "lead": 18,
-    "mae": 2.34
+    "mae": 2.303
    },
    {
     "lead": 19,
-    "mae": 1.858
+    "mae": 1.903
    },
    {
     "lead": 20,
-    "mae": 2.102
+    "mae": 2.121
    },
    {
     "lead": 21,
-    "mae": 2.57
+    "mae": 2.53
    },
    {
     "lead": 22,
-    "mae": 2.2
+    "mae": 2.262
    },
    {
     "lead": 23,
-    "mae": 2.379
+    "mae": 2.395
    },
    {
     "lead": 24,
-    "mae": 2.1
+    "mae": 2.171
    },
    {
     "lead": 25,
-    "mae": 2.562
+    "mae": 2.525
    },
    {
     "lead": 26,
-    "mae": 2.246
+    "mae": 2.307
    },
    {
     "lead": 27,
-    "mae": 1.968
+    "mae": 1.905
    },
    {
     "lead": 28,
-    "mae": 2.789
+    "mae": 2.748
    },
    {
     "lead": 29,
-    "mae": 2.268
+    "mae": 2.249
    },
    {
     "lead": 30,
-    "mae": 2.917
+    "mae": 2.895
    },
    {
     "lead": 31,
-    "mae": 2.618
+    "mae": 2.581
    },
    {
     "lead": 32,
-    "mae": 2.406
+    "mae": 2.404
    },
    {
     "lead": 33,
-    "mae": 1.913
+    "mae": 1.887
    },
    {
     "lead": 34,
-    "mae": 2.423
+    "mae": 2.386
    },
    {
     "lead": 35,
-    "mae": 2.31
+    "mae": 2.312
    },
    {
     "lead": 36,
-    "mae": 2.293
+    "mae": 2.289
    },
    {
     "lead": 37,
-    "mae": 2.43
+    "mae": 2.442
    },
    {
     "lead": 38,
-    "mae": 2.421
+    "mae": 2.365
    },
    {
     "lead": 39,
-    "mae": 2.622
+    "mae": 2.592
    },
    {
     "lead": 40,
-    "mae": 2.771
+    "mae": 2.727
    },
    {
     "lead": 41,
-    "mae": 2.406
+    "mae": 2.341
    },
    {
     "lead": 42,
-    "mae": 2.754
+    "mae": 2.745
    },
    {
     "lead": 43,
-    "mae": 2.231
+    "mae": 2.223
    },
    {
     "lead": 44,
-    "mae": 2.672
+    "mae": 2.629
    },
    {
     "lead": 45,
-    "mae": 2.344
+    "mae": 2.316
    },
    {
     "lead": 46,
-    "mae": 2.589
+    "mae": 2.58
    },
    {
     "lead": 47,
-    "mae": 2.882
+    "mae": 2.866
    }
   ]
  },
  "persistence_baseline": {
   "temperature": {
-   "persistence_mae": 1.852,
-   "forecast_mae": 0.819,
-   "skill": 0.558
+   "persistence_mae": 1.844,
+   "forecast_mae": 0.816,
+   "skill": 0.557
   },
   "humidity": {
-   "persistence_mae": 7.794,
-   "forecast_mae": 2.9,
-   "skill": 0.628
+   "persistence_mae": 7.741,
+   "forecast_mae": 2.893,
+   "skill": 0.626
   },
   "rainfall": {
-   "persistence_mae": 1.303,
-   "forecast_mae": 0.916,
+   "persistence_mae": 1.295,
+   "forecast_mae": 0.91,
    "skill": 0.297
   },
   "wind_speed": {
-   "persistence_mae": 2.686,
-   "forecast_mae": 2.351,
-   "skill": 0.125
+   "persistence_mae": 2.691,
+   "forecast_mae": 2.344,
+   "skill": 0.129
   }
  },
  "bias_corrected": {
   "temperature": {
-   "raw_mae": 0.874,
-   "corrected_mae": 0.745
+   "raw_mae": 0.865,
+   "corrected_mae": 0.722
   },
   "humidity": {
-   "raw_mae": 3.143,
-   "corrected_mae": 3.177
+   "raw_mae": 3.116,
+   "corrected_mae": 3.14
   },
   "rainfall": {
-   "raw_mae": 0.786,
-   "corrected_mae": 0.821
+   "raw_mae": 0.779,
+   "corrected_mae": 0.81
   },
   "wind_speed": {
-   "raw_mae": 2.393,
-   "corrected_mae": 2.357
+   "raw_mae": 2.373,
+   "corrected_mae": 2.347
   }
  },
  "rain_events": {
   "threshold_obs_mm": 0.1,
   "threshold_prob_pct": 50,
   "overall": {
-   "n": 2582,
-   "hits": 967,
+   "n": 2627,
+   "hits": 1012,
    "misses": 592,
    "false_alarms": 228,
    "correct_negatives": 795,
-   "accuracy": 0.682,
-   "pod": 0.62,
-   "far": 0.191,
-   "csi": 0.541,
-   "f1": 0.702,
-   "brier": 0.203
+   "accuracy": 0.688,
+   "pod": 0.631,
+   "far": 0.184,
+   "csi": 0.552,
+   "f1": 0.712,
+   "brier": 0.2
   },
   "by_lead_bucket": {
    "1-6h": {
-    "n": 317,
-    "hits": 104,
+    "n": 322,
+    "hits": 109,
     "misses": 87,
     "false_alarms": 17,
     "correct_negatives": 109,
-    "accuracy": 0.672,
-    "pod": 0.545,
-    "far": 0.14,
-    "csi": 0.5,
-    "f1": 0.667,
-    "brier": 0.208
+    "accuracy": 0.677,
+    "pod": 0.556,
+    "far": 0.135,
+    "csi": 0.512,
+    "f1": 0.677,
+    "brier": 0.205
    },
    "7-12h": {
-    "n": 352,
-    "hits": 137,
+    "n": 358,
+    "hits": 143,
     "misses": 83,
     "false_alarms": 23,
     "correct_negatives": 109,
-    "accuracy": 0.699,
-    "pod": 0.623,
-    "far": 0.144,
-    "csi": 0.564,
-    "f1": 0.721,
-    "brier": 0.197
+    "accuracy": 0.704,
+    "pod": 0.633,
+    "far": 0.139,
+    "csi": 0.574,
+    "f1": 0.73,
+    "brier": 0.194
    },
    "13-24h": {
-    "n": 702,
-    "hits": 253,
+    "n": 715,
+    "hits": 266,
     "misses": 158,
     "false_alarms": 63,
     "correct_negatives": 228,
-    "accuracy": 0.685,
-    "pod": 0.616,
-    "far": 0.199,
-    "csi": 0.534,
-    "f1": 0.696,
-    "brier": 0.207
+    "accuracy": 0.691,
+    "pod": 0.627,
+    "far": 0.191,
+    "csi": 0.546,
+    "f1": 0.707,
+    "brier": 0.204
    },
    "25-48h": {
-    "n": 1211,
-    "hits": 473,
+    "n": 1232,
+    "hits": 494,
     "misses": 264,
     "false_alarms": 125,
     "correct_negatives": 349,
-    "accuracy": 0.679,
-    "pod": 0.642,
-    "far": 0.209,
-    "csi": 0.549,
-    "f1": 0.709,
-    "brier": 0.201
+    "accuracy": 0.684,
+    "pod": 0.652,
+    "far": 0.202,
+    "csi": 0.559,
+    "f1": 0.718,
+    "brier": 0.198
    }
   }
  },
@@ -1723,6 +1723,26 @@
      "observed": 6.3
     },
     "rain_prob": 74.0
+   },
+   {
+    "time": "2026-12-19T19:00",
+    "temperature": {
+     "forecast": 25.6,
+     "observed": 26.3
+    },
+    "humidity": {
+     "forecast": 99.0,
+     "observed": 98.0
+    },
+    "rainfall": {
+     "forecast": 0.9,
+     "observed": 0.5
+    },
+    "wind_speed": {
+     "forecast": 5.4,
+     "observed": 3.0
+    },
+    "rain_prob": 100.0
    }
   ],
   "lead_6h": [
@@ -2930,19 +2950,19 @@
     "time": "2026-12-19T18:00",
     "temperature": {
      "forecast": 26.2,
-     "observed": 26.1
+     "observed": 26.6
     },
     "humidity": {
      "forecast": 96.0,
-     "observed": 96.0
+     "observed": 93.0
     },
     "rainfall": {
      "forecast": 0.8,
-     "observed": 1.8
+     "observed": 2.0
     },
     "wind_speed": {
      "forecast": 3.7,
-     "observed": 4.9
+     "observed": 0.7
     },
     "rain_prob": 100.0
    }
@@ -4187,6 +4207,26 @@
      "observed": 1.5
     },
     "rain_prob": 99.0
+   },
+   {
+    "time": "2026-12-19T19:00",
+    "temperature": {
+     "forecast": 25.6,
+     "observed": 26.3
+    },
+    "humidity": {
+     "forecast": 97.0,
+     "observed": 98.0
+    },
+    "rainfall": {
+     "forecast": 0.9,
+     "observed": 0.5
+    },
+    "wind_speed": {
+     "forecast": 2.6,
+     "observed": 3.0
+    },
+    "rain_prob": 100.0
    }
   ],
   "lead_24h": [
@@ -5289,6 +5329,26 @@
      "observed": 1.5
     },
     "rain_prob": 93.0
+   },
+   {
+    "time": "2026-12-19T22:00",
+    "temperature": {
+     "forecast": 24.6,
+     "observed": 25.7
+    },
+    "humidity": {
+     "forecast": 99.0,
+     "observed": 96.0
+    },
+    "rainfall": {
+     "forecast": 1.7,
+     "observed": 1.8
+    },
+    "wind_speed": {
+     "forecast": 6.9,
+     "observed": 0.8
+    },
+    "rain_prob": 81.0
    }
   ]
  },
@@ -9334,444 +9394,479 @@
   },
   {
    "time": "2026-12-19T17:00",
-   "temperature": 26.3,
-   "humidity": 92.0,
-   "rainfall": 4.1,
-   "wind_speed": 0.9
+   "temperature": 26.9,
+   "humidity": 94.0,
+   "rainfall": 1.1,
+   "wind_speed": 5.1
   },
   {
    "time": "2026-12-19T18:00",
-   "temperature": 26.1,
+   "temperature": 26.6,
+   "humidity": 93.0,
+   "rainfall": 2.0,
+   "wind_speed": 0.7
+  },
+  {
+   "time": "2026-12-19T19:00",
+   "temperature": 26.3,
+   "humidity": 98.0,
+   "rainfall": 0.5,
+   "wind_speed": 3.0
+  },
+  {
+   "time": "2026-12-19T20:00",
+   "temperature": 26.4,
+   "humidity": 93.0,
+   "rainfall": 0.7,
+   "wind_speed": 0.7
+  },
+  {
+   "time": "2026-12-19T21:00",
+   "temperature": 26.0,
+   "humidity": 93.0,
+   "rainfall": 2.4,
+   "wind_speed": 1.9
+  },
+  {
+   "time": "2026-12-19T22:00",
+   "temperature": 25.7,
    "humidity": 96.0,
    "rainfall": 1.8,
-   "wind_speed": 4.9
+   "wind_speed": 0.8
+  },
+  {
+   "time": "2026-12-19T23:00",
+   "temperature": 25.6,
+   "humidity": 99.0,
+   "rainfall": 0.7,
+   "wind_speed": 3.3
   }
  ],
  "latest_forecast": {
-  "issued_at": "2026-12-19 18:00:00",
+  "issued_at": "2026-12-19 23:00:00",
   "rows": [
    {
-    "time": "2026-12-19T19:00",
-    "lead": 1,
-    "temperature": 25.6,
-    "humidity": 99.0,
-    "rainfall": 0.9,
-    "wind_speed": 5.4,
-    "rain_prob": 100.0
-   },
-   {
-    "time": "2026-12-19T20:00",
-    "lead": 2,
-    "temperature": 25.8,
-    "humidity": 97.0,
-    "rainfall": 0.5,
-    "wind_speed": 1.7,
-    "rain_prob": 98.0
-   },
-   {
-    "time": "2026-12-19T21:00",
-    "lead": 3,
-    "temperature": 25.4,
-    "humidity": 99.0,
-    "rainfall": 0.5,
-    "wind_speed": 3.6,
-    "rain_prob": 95.0
-   },
-   {
-    "time": "2026-12-19T22:00",
-    "lead": 4,
-    "temperature": 25.3,
-    "humidity": 97.0,
-    "rainfall": 0.9,
-    "wind_speed": 3.7,
-    "rain_prob": 90.0
-   },
-   {
-    "time": "2026-12-19T23:00",
-    "lead": 5,
-    "temperature": 24.9,
-    "humidity": 98.0,
-    "rainfall": 1.3,
-    "wind_speed": 1.0,
-    "rain_prob": 84.0
-   },
-   {
     "time": "2026-12-20T00:00",
-    "lead": 6,
-    "temperature": 25.0,
-    "humidity": 98.0,
-    "rainfall": 0.5,
-    "wind_speed": 1.3,
-    "rain_prob": 74.0
+    "lead": 1,
+    "temperature": 25.5,
+    "humidity": 99.0,
+    "rainfall": 1.6,
+    "wind_speed": 1.6,
+    "rain_prob": 92.0
    },
    {
     "time": "2026-12-20T01:00",
-    "lead": 7,
-    "temperature": 24.9,
+    "lead": 2,
+    "temperature": 25.1,
     "humidity": 99.0,
-    "rainfall": 0.7,
-    "wind_speed": 0.3,
-    "rain_prob": 63.0
+    "rainfall": 1.3,
+    "wind_speed": 6.2,
+    "rain_prob": 92.0
    },
    {
     "time": "2026-12-20T02:00",
-    "lead": 8,
-    "temperature": 24.8,
+    "lead": 3,
+    "temperature": 25.0,
     "humidity": 99.0,
-    "rainfall": 0.1,
-    "wind_speed": 2.5,
-    "rain_prob": 53.0
+    "rainfall": 1.5,
+    "wind_speed": 2.2,
+    "rain_prob": 90.0
    },
    {
     "time": "2026-12-20T03:00",
-    "lead": 9,
+    "lead": 4,
     "temperature": 24.8,
-    "humidity": 99.0,
-    "rainfall": 0.0,
-    "wind_speed": 2.4,
-    "rain_prob": 46.0
+    "humidity": 100.0,
+    "rainfall": 1.3,
+    "wind_speed": 0.7,
+    "rain_prob": 86.0
    },
    {
     "time": "2026-12-20T04:00",
-    "lead": 10,
-    "temperature": 24.7,
-    "humidity": 99.0,
-    "rainfall": 0.0,
-    "wind_speed": 2.9,
-    "rain_prob": 41.0
+    "lead": 5,
+    "temperature": 24.8,
+    "humidity": 100.0,
+    "rainfall": 0.4,
+    "wind_speed": 3.6,
+    "rain_prob": 80.0
    },
    {
     "time": "2026-12-20T05:00",
-    "lead": 11,
-    "temperature": 24.6,
+    "lead": 6,
+    "temperature": 24.8,
     "humidity": 99.0,
-    "rainfall": 0.0,
-    "wind_speed": 3.5,
-    "rain_prob": 35.0
+    "rainfall": 0.1,
+    "wind_speed": 2.6,
+    "rain_prob": 71.0
    },
    {
     "time": "2026-12-20T06:00",
-    "lead": 12,
-    "temperature": 24.7,
+    "lead": 7,
+    "temperature": 24.9,
     "humidity": 98.0,
     "rainfall": 0.0,
-    "wind_speed": 2.3,
-    "rain_prob": 28.0
+    "wind_speed": 3.2,
+    "rain_prob": 56.0
    },
    {
     "time": "2026-12-20T07:00",
-    "lead": 13,
-    "temperature": 24.7,
-    "humidity": 99.0,
+    "lead": 8,
+    "temperature": 25.0,
+    "humidity": 98.0,
     "rainfall": 0.0,
-    "wind_speed": 5.0,
-    "rain_prob": 21.0
+    "wind_speed": 1.7,
+    "rain_prob": 39.0
    },
    {
     "time": "2026-12-20T08:00",
-    "lead": 14,
-    "temperature": 24.8,
+    "lead": 9,
+    "temperature": 25.1,
     "humidity": 98.0,
     "rainfall": 0.0,
-    "wind_speed": 4.3,
-    "rain_prob": 16.0
+    "wind_speed": 3.4,
+    "rain_prob": 25.0
    },
    {
     "time": "2026-12-20T09:00",
-    "lead": 15,
-    "temperature": 25.7,
-    "humidity": 93.0,
-    "rainfall": 0.0,
-    "wind_speed": 2.7,
-    "rain_prob": 14.0
+    "lead": 10,
+    "temperature": 25.6,
+    "humidity": 96.0,
+    "rainfall": 0.1,
+    "wind_speed": 3.4,
+    "rain_prob": 16.0
    },
    {
     "time": "2026-12-20T10:00",
-    "lead": 16,
-    "temperature": 26.6,
-    "humidity": 89.0,
+    "lead": 11,
+    "temperature": 26.2,
+    "humidity": 92.0,
     "rainfall": 0.1,
-    "wind_speed": 0.9,
-    "rain_prob": 15.0
+    "wind_speed": 3.0,
+    "rain_prob": 12.0
    },
    {
     "time": "2026-12-20T11:00",
-    "lead": 17,
-    "temperature": 28.1,
-    "humidity": 81.0,
-    "rainfall": 0.3,
-    "wind_speed": 3.4,
-    "rain_prob": 22.0
+    "lead": 12,
+    "temperature": 27.9,
+    "humidity": 87.0,
+    "rainfall": 0.1,
+    "wind_speed": 2.3,
+    "rain_prob": 14.0
    },
    {
     "time": "2026-12-20T12:00",
-    "lead": 18,
-    "temperature": 29.2,
-    "humidity": 77.0,
-    "rainfall": 0.4,
-    "wind_speed": 5.5,
-    "rain_prob": 42.0
+    "lead": 13,
+    "temperature": 29.4,
+    "humidity": 80.0,
+    "rainfall": 0.1,
+    "wind_speed": 4.6,
+    "rain_prob": 28.0
    },
    {
     "time": "2026-12-20T13:00",
-    "lead": 19,
-    "temperature": 29.9,
-    "humidity": 77.0,
-    "rainfall": 0.2,
-    "wind_speed": 7.1,
-    "rain_prob": 68.0
+    "lead": 14,
+    "temperature": 29.0,
+    "humidity": 80.0,
+    "rainfall": 0.4,
+    "wind_speed": 7.6,
+    "rain_prob": 49.0
    },
    {
     "time": "2026-12-20T14:00",
-    "lead": 20,
-    "temperature": 30.4,
-    "humidity": 73.0,
-    "rainfall": 0.0,
-    "wind_speed": 8.0,
-    "rain_prob": 88.0
+    "lead": 15,
+    "temperature": 28.0,
+    "humidity": 85.0,
+    "rainfall": 5.0,
+    "wind_speed": 6.1,
+    "rain_prob": 67.0
    },
    {
     "time": "2026-12-20T15:00",
-    "lead": 21,
-    "temperature": 29.6,
-    "humidity": 76.0,
-    "rainfall": 0.2,
-    "wind_speed": 7.6,
-    "rain_prob": 97.0
+    "lead": 16,
+    "temperature": 28.8,
+    "humidity": 84.0,
+    "rainfall": 1.3,
+    "wind_speed": 3.6,
+    "rain_prob": 80.0
    },
    {
     "time": "2026-12-20T16:00",
-    "lead": 22,
-    "temperature": 27.4,
-    "humidity": 93.0,
-    "rainfall": 1.5,
-    "wind_speed": 2.7,
-    "rain_prob": 99.0
+    "lead": 17,
+    "temperature": 26.6,
+    "humidity": 91.0,
+    "rainfall": 3.6,
+    "wind_speed": 3.8,
+    "rain_prob": 91.0
    },
    {
     "time": "2026-12-20T17:00",
-    "lead": 23,
-    "temperature": 26.8,
-    "humidity": 92.0,
-    "rainfall": 2.6,
-    "wind_speed": 2.9,
-    "rain_prob": 100.0
+    "lead": 18,
+    "temperature": 26.1,
+    "humidity": 95.0,
+    "rainfall": 4.0,
+    "wind_speed": 4.8,
+    "rain_prob": 98.0
    },
    {
     "time": "2026-12-20T18:00",
-    "lead": 24,
+    "lead": 19,
     "temperature": 26.1,
     "humidity": 95.0,
-    "rainfall": 1.0,
-    "wind_speed": 2.0,
+    "rainfall": 0.6,
+    "wind_speed": 3.2,
     "rain_prob": 100.0
    },
    {
     "time": "2026-12-20T19:00",
-    "lead": 25,
-    "temperature": 25.4,
-    "humidity": 97.0,
-    "rainfall": 1.1,
-    "wind_speed": 2.4,
+    "lead": 20,
+    "temperature": 25.2,
+    "humidity": 96.0,
+    "rainfall": 0.9,
+    "wind_speed": 3.6,
     "rain_prob": 100.0
    },
    {
     "time": "2026-12-20T20:00",
-    "lead": 26,
-    "temperature": 25.2,
+    "lead": 21,
+    "temperature": 24.8,
     "humidity": 98.0,
-    "rainfall": 0.7,
-    "wind_speed": 5.0,
+    "rainfall": 1.8,
+    "wind_speed": 2.4,
     "rain_prob": 98.0
    },
    {
     "time": "2026-12-20T21:00",
-    "lead": 27,
-    "temperature": 24.5,
-    "humidity": 99.0,
-    "rainfall": 1.9,
-    "wind_speed": 4.0,
-    "rain_prob": 94.0
+    "lead": 22,
+    "temperature": 24.6,
+    "humidity": 98.0,
+    "rainfall": 2.2,
+    "wind_speed": 3.1,
+    "rain_prob": 96.0
    },
    {
     "time": "2026-12-20T22:00",
-    "lead": 28,
-    "temperature": 24.4,
+    "lead": 23,
+    "temperature": 24.3,
     "humidity": 99.0,
-    "rainfall": 0.9,
-    "wind_speed": 5.9,
-    "rain_prob": 87.0
+    "rainfall": 1.5,
+    "wind_speed": 2.8,
+    "rain_prob": 93.0
    },
    {
     "time": "2026-12-20T23:00",
-    "lead": 29,
+    "lead": 24,
     "temperature": 24.4,
     "humidity": 99.0,
-    "rainfall": 0.0,
-    "wind_speed": 0.0,
-    "rain_prob": 80.0
+    "rainfall": 0.5,
+    "wind_speed": 5.1,
+    "rain_prob": 88.0
    },
    {
     "time": "2026-12-21T00:00",
-    "lead": 30,
-    "temperature": 24.5,
+    "lead": 25,
+    "temperature": 24.0,
     "humidity": 99.0,
-    "rainfall": 0.0,
-    "wind_speed": 5.1,
-    "rain_prob": 71.0
+    "rainfall": 0.6,
+    "wind_speed": 7.6,
+    "rain_prob": 83.0
    },
    {
     "time": "2026-12-21T01:00",
-    "lead": 31,
-    "temperature": 24.3,
-    "humidity": 100.0,
-    "rainfall": 0.2,
-    "wind_speed": 6.6,
-    "rain_prob": 61.0
+    "lead": 26,
+    "temperature": 23.9,
+    "humidity": 99.0,
+    "rainfall": 0.5,
+    "wind_speed": 4.1,
+    "rain_prob": 77.0
    },
    {
     "time": "2026-12-21T02:00",
-    "lead": 32,
-    "temperature": 24.2,
-    "humidity": 100.0,
+    "lead": 27,
+    "temperature": 24.0,
+    "humidity": 98.0,
     "rainfall": 0.1,
-    "wind_speed": 2.8,
-    "rain_prob": 51.0
+    "wind_speed": 3.3,
+    "rain_prob": 67.0
    },
    {
     "time": "2026-12-21T03:00",
-    "lead": 33,
-    "temperature": 24.2,
+    "lead": 28,
+    "temperature": 23.8,
     "humidity": 99.0,
     "rainfall": 0.0,
-    "wind_speed": 1.4,
-    "rain_prob": 40.0
+    "wind_speed": 5.9,
+    "rain_prob": 50.0
    },
    {
     "time": "2026-12-21T04:00",
-    "lead": 34,
-    "temperature": 24.1,
+    "lead": 29,
+    "temperature": 23.5,
     "humidity": 99.0,
     "rainfall": 0.0,
-    "wind_speed": 0.7,
-    "rain_prob": 28.0
+    "wind_speed": 3.6,
+    "rain_prob": 30.0
    },
    {
     "time": "2026-12-21T05:00",
-    "lead": 35,
-    "temperature": 24.1,
-    "humidity": 98.0,
+    "lead": 30,
+    "temperature": 23.4,
+    "humidity": 99.0,
     "rainfall": 0.0,
-    "wind_speed": 0.0,
-    "rain_prob": 18.0
+    "wind_speed": 2.8,
+    "rain_prob": 14.0
    },
    {
     "time": "2026-12-21T06:00",
-    "lead": 36,
-    "temperature": 24.1,
-    "humidity": 98.0,
+    "lead": 31,
+    "temperature": 23.2,
+    "humidity": 99.0,
     "rainfall": 0.0,
-    "wind_speed": 4.4,
-    "rain_prob": 11.0
+    "wind_speed": 3.4,
+    "rain_prob": 8.0
    },
    {
     "time": "2026-12-21T07:00",
-    "lead": 37,
-    "temperature": 23.8,
-    "humidity": 100.0,
+    "lead": 32,
+    "temperature": 23.2,
+    "humidity": 99.0,
     "rainfall": 0.0,
-    "wind_speed": 3.2,
-    "rain_prob": 5.0
+    "wind_speed": 4.0,
+    "rain_prob": 6.0
    },
    {
     "time": "2026-12-21T08:00",
-    "lead": 38,
-    "temperature": 24.1,
+    "lead": 33,
+    "temperature": 23.5,
     "humidity": 98.0,
     "rainfall": 0.0,
-    "wind_speed": 4.1,
-    "rain_prob": 2.0
+    "wind_speed": 2.2,
+    "rain_prob": 6.0
    },
    {
     "time": "2026-12-21T09:00",
-    "lead": 39,
-    "temperature": 25.1,
-    "humidity": 94.0,
+    "lead": 34,
+    "temperature": 24.7,
+    "humidity": 95.0,
     "rainfall": 0.0,
-    "wind_speed": 3.3,
-    "rain_prob": 0.0
-   },
-   {
-    "time": "2026-12-21T10:00",
-    "lead": 40,
-    "temperature": 26.9,
-    "humidity": 84.0,
-    "rainfall": 0.0,
-    "wind_speed": 3.5,
-    "rain_prob": 0.0
-   },
-   {
-    "time": "2026-12-21T11:00",
-    "lead": 41,
-    "temperature": 28.5,
-    "humidity": 78.0,
-    "rainfall": 0.0,
-    "wind_speed": 3.6,
+    "wind_speed": 2.9,
     "rain_prob": 4.0
    },
    {
+    "time": "2026-12-21T10:00",
+    "lead": 35,
+    "temperature": 26.3,
+    "humidity": 90.0,
+    "rainfall": 0.0,
+    "wind_speed": 0.9,
+    "rain_prob": 3.0
+   },
+   {
+    "time": "2026-12-21T11:00",
+    "lead": 36,
+    "temperature": 28.2,
+    "humidity": 78.0,
+    "rainfall": 0.0,
+    "wind_speed": 2.7,
+    "rain_prob": 6.0
+   },
+   {
     "time": "2026-12-21T12:00",
-    "lead": 42,
-    "temperature": 29.2,
-    "humidity": 73.0,
-    "rainfall": 0.2,
-    "wind_speed": 3.1,
-    "rain_prob": 16.0
+    "lead": 37,
+    "temperature": 29.5,
+    "humidity": 74.0,
+    "rainfall": 0.1,
+    "wind_speed": 3.8,
+    "rain_prob": 15.0
    },
    {
     "time": "2026-12-21T13:00",
-    "lead": 43,
-    "temperature": 30.7,
-    "humidity": 68.0,
-    "rainfall": 0.2,
-    "wind_speed": 5.1,
-    "rain_prob": 32.0
+    "lead": 38,
+    "temperature": 30.2,
+    "humidity": 72.0,
+    "rainfall": 0.0,
+    "wind_speed": 5.5,
+    "rain_prob": 29.0
    },
    {
     "time": "2026-12-21T14:00",
-    "lead": 44,
-    "temperature": 31.1,
-    "humidity": 67.0,
-    "rainfall": 0.2,
-    "wind_speed": 6.8,
-    "rain_prob": 49.0
+    "lead": 39,
+    "temperature": 30.8,
+    "humidity": 69.0,
+    "rainfall": 0.0,
+    "wind_speed": 7.4,
+    "rain_prob": 43.0
    },
    {
     "time": "2026-12-21T15:00",
-    "lead": 45,
-    "temperature": 30.5,
-    "humidity": 70.0,
-    "rainfall": 0.2,
-    "wind_speed": 1.9,
-    "rain_prob": 66.0
+    "lead": 40,
+    "temperature": 29.7,
+    "humidity": 76.0,
+    "rainfall": 1.0,
+    "wind_speed": 6.0,
+    "rain_prob": 59.0
    },
    {
     "time": "2026-12-21T16:00",
-    "lead": 46,
-    "temperature": 28.6,
-    "humidity": 81.0,
+    "lead": 41,
+    "temperature": 28.9,
+    "humidity": 77.0,
     "rainfall": 1.0,
-    "wind_speed": 4.3,
-    "rain_prob": 84.0
+    "wind_speed": 9.7,
+    "rain_prob": 77.0
    },
    {
     "time": "2026-12-21T17:00",
+    "lead": 42,
+    "temperature": 27.7,
+    "humidity": 88.0,
+    "rainfall": 2.0,
+    "wind_speed": 7.9,
+    "rain_prob": 90.0
+   },
+   {
+    "time": "2026-12-21T18:00",
+    "lead": 43,
+    "temperature": 27.3,
+    "humidity": 88.0,
+    "rainfall": 0.4,
+    "wind_speed": 3.8,
+    "rain_prob": 98.0
+   },
+   {
+    "time": "2026-12-21T19:00",
+    "lead": 44,
+    "temperature": 25.9,
+    "humidity": 95.0,
+    "rainfall": 4.2,
+    "wind_speed": 2.8,
+    "rain_prob": 100.0
+   },
+   {
+    "time": "2026-12-21T20:00",
+    "lead": 45,
+    "temperature": 25.1,
+    "humidity": 99.0,
+    "rainfall": 0.7,
+    "wind_speed": 6.8,
+    "rain_prob": 100.0
+   },
+   {
+    "time": "2026-12-21T21:00",
+    "lead": 46,
+    "temperature": 24.9,
+    "humidity": 98.0,
+    "rainfall": 0.1,
+    "wind_speed": 1.7,
+    "rain_prob": 91.0
+   },
+   {
+    "time": "2026-12-21T22:00",
     "lead": 47,
-    "temperature": 28.3,
-    "humidity": 81.0,
-    "rainfall": 0.8,
-    "wind_speed": 8.7,
-    "rain_prob": 96.0
+    "temperature": 24.6,
+    "humidity": 98.0,
+    "rainfall": 0.9,
+    "wind_speed": 2.7,
+    "rain_prob": 78.0
    }
   ]
  },
